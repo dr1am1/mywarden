@@ -111,6 +111,7 @@
 
 ## 更新方法：
 - 手动：打开你 Fork 的 GitHub 仓库，看到顶部同步提示后，点击 `Sync fork` ➜ `Update branch`
+- 使用 Cloudflare Workers Git 集成时，请将 Worker 连接到自己的 Fork，并将生产分支设为 `main`。同步后可到 Worker 的部署页面确认新版本是否上线。
 
 
 
